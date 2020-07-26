@@ -1,10 +1,13 @@
 ## Package commands 
 
+
+Package commands provides functions for CLI commands
+
 ```go
 import "github.com/ythosa/disguise/src/commands"
 ```
 
-### Package commands provides functions for CLI commands
+<br>
 
 #### Functions
 
