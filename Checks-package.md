@@ -12,32 +12,38 @@ import "github.com/ythosa/disguise/src/checks"
 
 ```go
 func CheckExtension(ext string) error
-    CheckExtension checks for correctness files extension.
+    // CheckExtension checks for correctness files extension.
+```
 
 ```go
 func CheckFilePrefix(folderPrefix string) error
-    CheckFilePrefix checks for correctness file markdown prefix.
+    // CheckFilePrefix checks for correctness file markdown prefix.
+```
 
 ```go
 func CheckFolderPrefix(folderPrefix string) error
-    CheckFolderPrefix checks for correctness folder markdown prefix.
+    // CheckFolderPrefix checks for correctness folder markdown prefix.
+```
 
 ```go
 func CheckInputData(url, ext, folderPrefix, filePrefix string) error
-    CheckInputData checks for correctness all passed arguments.
+    // CheckInputData checks for correctness all passed arguments.
+```
 
 ```go
 func CheckRepositoryURL(url string) error
-    CheckRepositoryURL checks for correctness repository url.
+    // CheckRepositoryURL checks for correctness repository url.
+```
 
+<br>
 
-TYPES
+#### Types
 
 ```go
 type InvalidInputError struct {
-        Name string
+        Name string // Name of passed argument
 }
-    InvalidInputError is error type if passed argument is invalid.
+    // InvalidInputError is error type if passed argument is invalid.
 ```
 
 ```go
